@@ -5,7 +5,19 @@
     <link>https://www.unomaha.edu/news/</link>
     <description>Latest news and headlines from the UNO News Center</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 02:13:50 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 09:07:09 +0000</lastBuildDate>
+    <item>
+      <title>Parking and Transit Services Updates</title>
+      <link>https://www.unomaha.edu/news/special-parking-information.php</link>
+      <guid isPermaLink="true">https://www.unomaha.edu/news/special-parking-information.php</guid>
+      <description>As the fall semester winds down, be aware of upcoming changes to parking enforcement and campus shuttle service.</description>
+    </item>
+    <item>
+      <title>University of Nebraska at Omaha Statement on the Passage of the Protect College Sports Act</title>
+      <link>https://www.unomaha.edu/news/2026/12/university-of-nebraska-at-omaha-statement-on-the-passage-of-the-protect-college-sports-act.php</link>
+      <guid isPermaLink="true">https://www.unomaha.edu/news/2026/12/university-of-nebraska-at-omaha-statement-on-the-passage-of-the-protect-college-sports-act.php</guid>
+      <description>A message from Vice Chancellor / Director of Athletics Adrian Dowell.</description>
+    </item>
     <item>
       <title>Omaha Celebrates +1,000 Graduates During December Commencement Ceremonies</title>
       <link>https://www.unomaha.edu/news/2026/12/omaha-celebrates+1,000-graduates-during-december-commencement-ceremonies.php</link>
@@ -41,12 +53,6 @@
       <link>https://www.unomaha.edu/news/2026/12/uno-names-juliana-nykolaiszyn-university-librarian-and-chief-knowledge-officer.php</link>
       <guid isPermaLink="true">https://www.unomaha.edu/news/2026/12/uno-names-juliana-nykolaiszyn-university-librarian-and-chief-knowledge-officer.php</guid>
       <description>Nykolaiszyn will lead Criss Library and shape UNO’s institutional knowledge strategy to advance student success, research growth, and innovation.</description>
-    </item>
-    <item>
-      <title>Parking and Transit Services Updates</title>
-      <link>https://www.unomaha.edu/news/special-parking-information.php</link>
-      <guid isPermaLink="true">https://www.unomaha.edu/news/special-parking-information.php</guid>
-      <description>As the fall semester winds down, be aware of upcoming changes to parking enforcement and campus shuttle service.</description>
     </item>
     <item>
       <title>UNO Completes Purchase Agreement to Launch Flight School</title>
@@ -119,12 +125,6 @@
       <link>https://www.unomaha.edu/news/retirement-celebrations.php</link>
       <guid isPermaLink="true">https://www.unomaha.edu/news/retirement-celebrations.php</guid>
       <description>Here's your chance to honor the service, dedication, and Maverick Spirit of retiring colleagues.</description>
-    </item>
-    <item>
-      <title>UNO Selected to Host International Ankle Symposium in 2028</title>
-      <link>https://www.unomaha.edu/news/2026/12/uno-selected-to-host-international-ankle-symposium-in-2028.php</link>
-      <guid isPermaLink="true">https://www.unomaha.edu/news/2026/12/uno-selected-to-host-international-ankle-symposium-in-2028.php</guid>
-      <description>Among global clinicians, scholars and researchers, UNO’s work in sports medicine, rehabilitation and more will be highlighted.</description>
     </item>
   </channel>
 </rss>
